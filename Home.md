@@ -77,7 +77,7 @@ C. Fixing is possible for system editable key figures. <br></br>
 D. Fixing is possible for a certain period, including all child values in the hierarchy.<br></br>
 <b> Answer: A </b>
 
-<b> Exam Study Guide by CertsChief</b>
+<h4> Exam Study Guide by CertsChief</h4>
 
 [CertsChief](https://www.certschief.com/) is an IT Certificate practice test material supplier with great many expert affirmation Tests. CertsChief [SAP](https://www.certschief.com/sap/) Test included items are listed below:
 
