@@ -63,8 +63,9 @@ B. Fixing is possible for manually editable key figures.
 C. Fixing is possible for system editable key figures. 
 D. Fixing is possible for a certain period, including all child values in the hierarchy.
 Answer: A
+
 Exam Study Guide by CertsChief
-CertsChief is an IT Certificate practice test material supplier with great many expert affirmation Tests. CertsChief SAP Test included items are listed below:
+[CertsChief](https://www.certschief.com/) is an IT Certificate practice test material supplier with great many expert affirmation Tests. CertsChief [SAP](https://www.certschief.com/sap/) Test included items are listed below:
 
 Electronic Programming
 Practice Test Programming
@@ -75,5 +76,5 @@ $15 off "CERTSCHIEF20"
 
 100% Money-Back Guarantee
 
-Keywords: sap ibp training online, sap ibp learning hub, sap ibp certification material, sap ibp certification dumps
+**Keywords:** sap ibp training online, sap ibp learning hub, sap ibp certification material, sap ibp certification dumps
 
